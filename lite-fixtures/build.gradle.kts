@@ -21,7 +21,7 @@ plugins {
 // registered numbers and that LiteWireWriter / <Message>SbeCodec honour them.
 // bench-sbe-android takes its Order from here too. Not published.
 dependencies {
-    api("com.google.protobuf:protobuf-javalite:4.36.2")
+    api("com.google.protobuf:protobuf-javalite:4.37.0")
     api(project(":pxf-android"))
     api(project(":sbe-runtime"))
     // pxf.BigFloat and pxf.Secret, which the corpus schemas import, generated

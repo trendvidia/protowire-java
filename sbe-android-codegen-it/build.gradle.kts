@@ -19,7 +19,7 @@ plugins {
 // and the canonical protowire repo at ../../protowire/.
 
 dependencies {
-    api("com.google.protobuf:protobuf-javalite:4.36.2")
+    api("com.google.protobuf:protobuf-javalite:4.37.0")
     api(project(":sbe-runtime"))
     // The plugin emits PxfMeta + PxfCodec for every message in addition to
     // the SBE companions, so the smoke test needs :pxf-android (and its

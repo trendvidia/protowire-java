@@ -28,7 +28,7 @@ sourceSets {
 
 dependencies {
     api(project(":pxf-runtime"))
-    api("com.google.protobuf:protobuf-javalite:4.36.2")
+    api("com.google.protobuf:protobuf-javalite:4.37.0")
 
     // Generated companions for keyed.proto, so the keyed fixtures run on what
     // the plugin emits. A test-only edge: lite-fixtures depends on this module.

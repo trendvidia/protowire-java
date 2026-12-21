@@ -20,7 +20,7 @@ plugins {
 
 dependencies {
     implementation(project(":lite-fixtures"))
-    implementation("com.google.protobuf:protobuf-javalite:4.36.2")
+    implementation("com.google.protobuf:protobuf-javalite:4.37.0")
     // protoc-gen-pxf-java-meta emits PxfMeta + PxfCodec for every message
     // alongside the SBE companions, so the bench's compile classpath
     // needs the PXF runtime classes too.

@@ -22,7 +22,7 @@ plugins {
 // the canonical protowire repo checked out as a sibling at `../../protowire/`.
 
 dependencies {
-    api("com.google.protobuf:protobuf-javalite:4.36.2")
+    api("com.google.protobuf:protobuf-javalite:4.37.0")
     api(project(":pxf-runtime"))
     api(project(":pxf-android"))
     api(project(":sbe-runtime"))

@@ -13,5 +13,5 @@ plugins {
 }
 
 dependencies {
-    compileOnly("com.google.protobuf:protobuf-javalite:4.36.2")
+    compileOnly("com.google.protobuf:protobuf-javalite:4.37.0")
 }

@@ -31,7 +31,7 @@ plugins {
 // :dump-envelope-pxf-android are their own application distributions.
 
 dependencies {
-    api("com.google.protobuf:protobuf-javalite:4.36.2")
+    api("com.google.protobuf:protobuf-javalite:4.37.0")
     api(project(":pxf-runtime"))  // generated PxfMeta classes implement org.protowire.pxf.PxfMeta
 
     configurations.all {

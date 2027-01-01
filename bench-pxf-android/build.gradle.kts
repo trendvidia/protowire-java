@@ -22,7 +22,7 @@ plugins {
 
 dependencies {
     implementation(project(":pxf-android"))
-    implementation("com.google.protobuf:protobuf-javalite:4.36.2")
+    implementation("com.google.protobuf:protobuf-javalite:4.37.0")
 
     configurations.all {
         exclude(group = "com.google.protobuf", module = "protobuf-java")
